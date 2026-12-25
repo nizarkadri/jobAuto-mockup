@@ -1,0 +1,6 @@
+{
+  "name": "jobs.",
+  "description": "Interactive UI design prototype for the jobs. local-first job search automation control center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
